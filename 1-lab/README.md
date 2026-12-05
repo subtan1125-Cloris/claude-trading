@@ -4,13 +4,16 @@
 
 ## 底层原理
 
-1. [复杂自适应系统](01-复杂自适应系统.md)：市场是什么
+1. [复杂自适应系统](01-complex-adaptive-systems.md)：市场是什么
 2. 周期、位置和赔率：现在身处何处（待写）
 3. 贝叶斯定理和凯利公式：我该怎么做（待写）
 
 ## 命名建议
 
-`YYYY-MM-DD-简短标题.md`，例如 `2026-12-05-均线突破.md`
+所有目录和文档名一律使用英文，小写字母加连字符。
+
+- 底层原理：`NN-short-title.md`，例如 `01-complex-adaptive-systems.md`
+- 交易想法：`YYYY-MM-DD-short-title.md`，例如 `2026-12-05-ma-breakout.md`
 
 ## 想法模板
 
