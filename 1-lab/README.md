@@ -6,7 +6,7 @@
 
 1. [复杂自适应系统](01-complex-adaptive-systems.md)：市场是什么
 2. [周期、位置和赔率](02-cycle-position-odds.md)：现在身处何处
-3. 贝叶斯定理和凯利公式：我该怎么做（待写）
+3. [贝叶斯定理和凯利公式](03-bayes-and-kelly.md)：我该怎么做
 
 ## 命名建议
 
