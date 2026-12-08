@@ -12,7 +12,7 @@
 
 `1-lab/00-framework-overview.md` 是总纲，也是全部文档的入口。修改原理文档后，同步检查总纲中的引用、准则、流程和清单是否需要更新。
 
-三篇原理之外有原理专题（`04-self-reference.md`、`05-three-layers-of-state.md`）：它们不是新的原理，而是把原理中的某个判断展开到可以使用的程度，引用时写作"自指篇""状态篇"。`2-measurement/` 存放测量层的文档。
+三篇原理之外有原理专题（`04-self-reference.md`、`05-three-layers-of-state.md`、`06-surfing-companies.md`）：它们不是新的原理，而是把原理中的某个判断展开到可以使用的程度，引用时写作"自指篇""状态篇""冲浪篇"。`2-measurement/` 存放测量层的文档。
 
 ## 命名与分支
 
