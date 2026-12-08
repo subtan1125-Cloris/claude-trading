@@ -22,9 +22,9 @@
 
 ## 测量层
 
-原理层之上的一层，文档在 [2-measurement](../2-measurement/README.md) 目录。
+原理层之上的一层，文档在 [3-measurement](../3-measurement/README.md) 目录。
 
-- [测量总则](../2-measurement/00-measurement-method.md)：把位置变成可以计算的读数。四步造一台仪器，五种误差各有对策
+- [测量总则](../3-measurement/00-measurement-method.md)：把位置变成可以计算的读数。四步造一台仪器，五种误差各有对策
 
 ## 研究材料
 
@@ -103,7 +103,7 @@
 所有目录和文档名一律使用英文，小写字母加连字符。
 
 - 底层原理和原理专题：`NN-short-title.md`，例如 `01-complex-adaptive-systems.md`、`04-self-reference.md`
-- 测量层：放在 `2-measurement/`，同样用 `NN-short-title.md`
+- 测量层：放在 `3-measurement/`，同样用 `NN-short-title.md`
 - 交易想法：`YYYY-MM-DD-short-title.md`，例如 `2026-12-05-ma-breakout.md`
 
 ## 想法模板
