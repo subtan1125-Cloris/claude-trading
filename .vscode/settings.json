@@ -1,0 +1,7 @@
+{
+  // 本仓库的 Markdown 文档默认用 VS Code 自带的预览打开：只读，不会改动文件，文件在磁盘上更新时自动刷新。
+  // 需要编辑时，右键文件 → "打开方式" → "文本编辑器"。
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.preview.editor"
+  }
+}
