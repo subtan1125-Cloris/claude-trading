@@ -136,6 +136,7 @@
 - 测量层：放在 `3-measurement/`，同样用 `NN-short-title.md`
 - 策略层：放在 `4-strategy/`，同样用 `NN-short-title.md`
 - 叙事库：放在 `5-library/`，条目放在 `narratives/<领域>-<组>/`（例如 `ai-compute`、`ai-apps`），同样用 `NN-short-title.md`，引用时写作"算力 3""应用 1"；每周的一页放在 `weekly/`，用 `YYYY-MM-DD.md`
+- 工作记录：放在 `worklog/`，当前进度是 `status.md`，会话记录用 `YYYY-MM-DD-short-title.md`
 - 交易想法：`YYYY-MM-DD-short-title.md`，例如 `2026-12-05-ma-breakout.md`
 
 ## 想法模板
