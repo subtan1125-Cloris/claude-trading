@@ -49,7 +49,7 @@
 
 - **定义**：对象被市场重新归类，聚过来的是另一批资金。
 - **识别信号**：新的一类分析师开始覆盖；被纳入新的指数或主题篮子；媒体换了称呼。
-- **案例**：Moderna 从"新冠疫苗公司"变成"肿瘤平台"。
+- **案例**：Moderna 从"新冠疫苗公司"变成"肿瘤平台"。2026 年 4 月，网络安全股从"被人工智能替代的软件"变成"保卫人工智能时代"，转折是两家公司成了 Anthropic Glasswing 计划的首批伙伴（[应用 2](narratives/ai-apps/02-cybersecurity.md)）。
 - **假象**：只换了称呼，盈利的来源没有变。
 
 ## 二、看跌的模式
@@ -133,7 +133,7 @@
 
 - **定义**：一个小产品或者一则消息，让市场在几天之内把一整类公司按"会被替代"或"会被管住"定价，这时还没有任何业绩上的证据。
 - **识别信号**：下跌有具体的日子和具体的导火索；同一周波及几个不相干的行业；公司的业绩没有变。
-- **进行中的例子**：2026 年 2 月，替代的恐慌两周内传到五个行业（[应用 6](narratives/ai-apps/06-scare-trade.md)）；11 月 4 日中期选举的次日，数据中心设备股一天跌 10% 到 13%，成文的法律一部还没有（[算力 11](narratives/ai-compute/11-cooling-electrical-construction.md)、[环境 3](narratives/ai-environment/03-politics-after-midterms.md)）。
+- **进行中的例子**：2026 年 2 月，替代的恐慌两周内传到五个行业（[应用 6](narratives/ai-apps/06-scare-trade.md)）；11 月 4 日中期选举的次日，数据中心设备股一天跌 10% 到 13%，成文的法律一部还没有（[算力 11](narratives/ai-compute/11-cooling-electrical-construction.md)、[环境 3](narratives/ai-environment/03-politics-after-midterms.md)）；9 月 14 日，前沿实验室的负责人呼吁放慢开发，费城半导体指数一天跌约 5.9%，一项有约束力的安排都没有（[环境 5](narratives/ai-environment/05-ai-safety.md)）。
 - **怎么分**：2 月那一次，十个月后还没有收复的只有两种：业绩证实了放慢的，和卖的东西本身就是人工智能能生成的。
 - **要问的**：被替代的是公司卖的东西本身，还是它的一道工序。
 

@@ -104,11 +104,11 @@
 | 搭台：模型和云平台 | [narratives/ai-platforms/](narratives/ai-platforms/) | 2 | 模型公司、云平台 |
 | 用路·数字：应用和替代 | [narratives/ai-apps/](narratives/ai-apps/) | 6 | 软件、安全、数据、外包、广告，以及被替代的一方 |
 | 用路·实体：实体智能和终端 | [narratives/ai-physical/](narratives/ai-physical/) | 5 | 无人驾驶、机器人、终端 |
-| 环境 | [narratives/ai-environment/](narratives/ai-environment/) | 4 | 利率、出口管制、政治、仓位和股票供给 |
+| 环境 | [narratives/ai-environment/](narratives/ai-environment/) | 5 | 利率、出口管制、政治、仓位和股票供给、人工智能安全 |
 
 - 从哪里进：
   - 想看全貌：[总地图](maps/ai.md)。
-  - 想查一个标签：[概念索引](concepts.md)，33 条入库的叙事和 27 个只登记的概念都在里面。
+  - 想查一个标签：[概念索引](concepts.md)，34 条入库的叙事和 27 个只登记的概念都在里面。
   - 看到一只股票异动：[代码索引](tickers.md)，全部条目的清单也在它的最后一节。
   - 算力链内部谁供谁：[算力链地图](maps/ai-compute.md)。
 - 最近一页：[2026-12-13 建库、扩充与本周要看的事](weekly/2026-12-13.md)

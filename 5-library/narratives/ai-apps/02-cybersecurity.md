@@ -8,16 +8,18 @@
 
 "笔记"指[研究笔记](../../../2-research/ai-narrative-census/notes/03-software-applications.md)，后面的数字是它的小节。价格是 2026 年 12 月 11 日的收盘数。
 
-> **说明**：本条目由 Claude 起草，Claude 是 Anthropic 开发的。这个板块的两次转折都由 Anthropic 的产品决定触发，下面的读法请自行复核。
+> **说明**：本条目由 Claude 起草，Claude 是 Anthropic 开发的。这个板块 2026 年的几次转折，多数由 Anthropic 的产品发布或声明触发（见[环境 5](../ai-environment/05-ai-safety.md)），下面的读法请自行复核。
 
 ## 故事
 
 因为模型越强，发动攻击的成本越低，每一个智能体又是一个新的身份和新的攻击入口，所以企业的安全开支会比信息技术预算涨得更快。所以平台型的安全公司是人工智能的受益者。
 
+2026 年推着这个板块走的，几乎都是前沿实验室的安全声明和发布决定，不是业绩（说法 5）。这些声明怎样同时推动芯片和安全股，见[环境 5](../ai-environment/05-ai-safety.md)。
+
 - **受益的对象**：Palo Alto Networks、CrowdStrike、Fortinet、Okta、Cloudflare、Zscaler。
 - **受损的对象**：没有。
 - **对立的叙事**：同样的模型也能写检测和修复的代码，安全功能会并进模型公司和云厂商自己的产品。伯恩斯坦的分析师在 9 月 17 日下调了三家公司的评级，说这个板块"可能跑过头了"，增长受限于客户的人手（笔记 3）。
-- **市场贴的标签**：两个月之内换过一次。2 月是"被人工智能替代的软件"，4 月以后是"保卫人工智能时代"。
+- **市场贴的标签**：两个月之内换过一次。2 月是"被人工智能替代的软件"，4 月以后是"保卫人工智能时代"。9 月 Palo Alto 的首席执行官又叫它"Mythos 时刻"（经 Axios，二手）。
 - **波及面**：它是应用软件里少数被当成受益者的一类，是[应用 1](01-software-replaced.md)的对照组。
 - **落空史**：2024 年 2 月，Palo Alto 因下调指引单日跌约 28%，几个月后收复（凭记忆，待核实）。
 - **对应的模式**：[换标签](../../patterns.md)。要查它的假象：只换了称呼，盈利的来源有没有变。
@@ -27,13 +29,17 @@
 | 日期 | 事件 | 出处 |
 |---|---|---|
 | 2026 年 2 月 20 日 | Anthropic 发布 Claude Code Security，安全股下跌 | [The Batch](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound) |
-| 4 月 10 日 | Anthropic 以可能被用于网络攻击为由，限制 Mythos 模型的发布。高盛的网络安全篮子当天见底 | [彭博，经 Insurance Journal 转载，9 月 25 日](https://www.insurancejournal.com/news/national/2026/09/25/886798.htm) |
-| 8 月 | CrowdStrike 的指引带来单日 20% 以上的涨幅，2019 年以来最大 | 同上 |
+| 3 月 27 日 | 《财富》报道 Anthropic 在测试的模型可能被黑客用来绕过现有防御。CrowdStrike、Palo Alto、Zscaler 各跌 5% 以上，Cloudflare 跌 3.4% | 二手，[笔记 07](../../../2-research/ai-narrative-census/notes/07-ai-safety.md) |
+| 4 月 7 日 | Anthropic 宣布 Glasswing 计划，Mythos Preview 不公开发布，只给防御方。12 家首批伙伴里有 CrowdStrike 和 Palo Alto Networks | [Anthropic 的页面](https://www.anthropic.com/project/glasswing) |
+| 4 月 10 日 | 高盛的网络安全篮子见底。彭博的说法是见底于"Anthropic 以可能被用于网络攻击为由限制 Mythos 模型的发布之后"，限制在 4 月 7 日宣布 | [彭博，经 Insurance Journal 转载，9 月 25 日](https://www.insurancejournal.com/news/national/2026/09/25/886798.htm) |
+| 8 月 | CrowdStrike 的指引带来单日 20% 以上的涨幅，2019 年以来最大。同月 OpenAI 的测试模型攻进 Hugging Face 一事传开，安全股上涨（"侏罗纪公园时刻"，二手） | 同上；笔记 07 |
+| 9 月 14 日 | 两天前（9 月 12 日，周六），Anthropic 的首席执行官阿莫代伊呼吁放慢前沿开发。芯片股下跌，安全股大涨：CrowdStrike 约 +14%，Palo Alto 约 +13%，各家报道在 +8% 到 +16% 之间 | 二手，笔记 07；[环境 5](../ai-environment/05-ai-safety.md) |
+| 9 月 11 日到 25 日 | 篮子涨 18%。伯恩斯坦 9 月 17 日说价格隐含的加速"可以和按用量收费的软件相比"；美银 9 月 18 日说市场在给"网络风险的阶跃式上升"定价 | 彭博，经 Insurance Journal |
 | 到 9 月下旬 | 篮子从低点翻倍以上；CrowdStrike、Palo Alto、Fortinet 从 4 月 10 日起各涨 130% 以上 | 同上 |
 | 12 月 3 日 | 美国国家安全局前一天发布后量子加密的指令，Palo Alto 涨 14.2%，Cloudflare 涨 13.2% | 二手，笔记 3 |
 | 12 月 7 日到 11 日 | Cloudflare 一周跌 19%，Okta 跌 14%，CrowdStrike 和 Zscaler 各跌 13% | 笔记 3。原因的说法互相矛盾，待核实 |
 
-从 2 月 20 日到 4 月 10 日，这些公司的基本面没有变，变的是故事。
+从 2 月 20 日到 4 月 10 日，这些公司的基本面没有变，变的是故事。转折在 4 月 7 日：CrowdStrike 和 Palo Alto 成了 Glasswing 的首批伙伴，同一种攻击能力从"替代它们的东西"变成"它们卖的东西"。
 
 ## 说法
 
@@ -43,6 +49,7 @@
 | 2. 安全公司的业绩在加速 | 2 | 只读到一个数据点：CrowdStrike 8 月的指引超出预期。六家公司最近一季的增速都没有查（笔记 3） | Fortinet、Cloudflare，2 月初；Palo Alto，2 月中下旬；CrowdStrike、Zscaler、Okta，3 月初（都是估计的日期） |
 | 3. 人工智能带来的攻击让安全预算跳升 | 1 到 2 | 这是卖方和公司的说法，没有找到预算数据（笔记 3） | 同上，看 2027 年的指引 |
 | 4. 模型公司自己做安全产品，分走预算（对立叙事） | 1 | Anthropic 在 2 月发布过一款，此后没有找到它拿到企业预算的证据 | 没有固定日期 |
+| 5. 板块的催化剂是实验室的安全声明，不是业绩 | 4 | 几次大转折都对得上实验室的声明或发布决定：2 月 20 日、3 月 27 日、4 月 7 日到 10 日、9 月 14 日。对得上业绩的只有 CrowdStrike 8 月的指引（见时间线） | 下一次声明或事件，没有固定日期 |
 
 ## 市场权重和差距
 
@@ -78,7 +85,9 @@
 - 六家公司最近一季的收入增速、年化收入和指引。这是最大的缺口。
 - 12 月 7 日到 11 日下跌的原因。有报道说迈克尔·伯里持有 CrowdStrike 和 Palo Alto 的看跌头寸，待核实。
 - CrowdStrike 的股价和市值对不上原来的股本，2026 年可能拆过股，待核实。
+- 9 月 14 日各家的收盘涨幅，报道不一（8% 到 16%），第二天回吐了多少也没有查到。
 
 ## 更新记录
 
 - 2026-12-13：建立。
+- 2026-12-13（补人工智能安全时）：时间线补了 3 月 27 日、4 月 7 日、9 月 14 日和 9 月下旬的卖方观点，写明 4 月 7 日 Glasswing 的伙伴名单是转折的原因；新增说法 5（催化剂是实验室的声明，4）。声明怎样同时推动芯片和安全股，放在新建的[环境 5](../ai-environment/05-ai-safety.md)。

@@ -2,7 +2,7 @@
 
 概念是市场贴的标签。它没有真假，也没有方向，只回答"哪些股票被当成一伙"。本页是整个人工智能主题的目录：市场上有哪些标签，各自有哪些股票，下面挂着哪些叙事。
 
-- 建立：2026-12-13　最近更新：2026-12-13（从算力链一个概念扩到五组）
+- 建立：2026-12-13　最近更新：2026-12-13（从算力链一个概念扩到五组；同日补上人工智能安全）
 - 价格是 2026 年 12 月 11 日的收盘数，出处在各条目和研究笔记里。涨跌幅取自数据网站，使用前应复核。
 - "热度"是 Claude 只凭涨跌幅和市盈率做的粗读，等技术分析模块复核。
 
@@ -16,7 +16,7 @@
 | 搭台（模型和云平台） | 把算力变成可以调用的模型和云服务 | 2 条 | 4 个 |
 | 用路·数字（应用和替代） | 用模型做软件、服务、广告；也包括被替代的一方 | 6 条 | 3 个 |
 | 用路·实体（实体智能和终端） | 把模型装进车、机器人和设备 | 5 条 | 5 个 |
-| 环境 | 利率、管制、政治、仓位。它们不是买卖的对象，改变的是别的条目的读法 | 4 条 | 10 个 |
+| 环境 | 利率、管制、政治、仓位、安全。它们不是买卖的对象，改变的是别的条目的读法 | 5 条 | 10 个 |
 
 条目的编号是"算力 1""平台 1""应用 1""实体 1""环境 1"。五组之间的关系、统一的日历见[总地图](maps/ai.md)。从股票代码反查概念，用[代码索引](tickers.md)。
 
@@ -77,7 +77,7 @@
 | 概念 | 成员 | 2026 年以来 | 热度 | 挂着的叙事 |
 |---|---|---|---|---|
 | 应用软件 | CRM、NOW、ADBE、INTU、HUBS、MNDY、WDAY、TEAM、ADSK | −22% 到 −58% | 冷 | [应用 1](narratives/ai-apps/01-software-replaced.md)（空；对立的多头挂在同一批股票上） |
-| 网络安全 | PANW、CRWD、FTNT、OKTA、NET、ZS | +15% 到 +139% | 热 | [应用 2](narratives/ai-apps/02-cybersecurity.md)（多，价格走在前面） |
+| 网络安全 | PANW、CRWD、FTNT、OKTA、NET、ZS | +15% 到 +139% | 热 | [应用 2](narratives/ai-apps/02-cybersecurity.md)（多，价格走在前面）；催化剂见[环境 5](narratives/ai-environment/05-ai-safety.md) |
 | 数据和基础软件 | SNOW、DDOG、MDB、PLTR | −40% 到 +22% | 分歧 | [应用 3](narratives/ai-apps/03-data-platforms.md)（多） |
 | 信息技术服务和外包 | ACN、INFY、CTSH、EPAM、GLOB、CNXC；RHI、TASK | −33% 到 −8%；RHI +36%，TASK +27% | 退潮 | [应用 4](narratives/ai-apps/04-it-services.md)（空） |
 | 广告和消费互联网 | META、GOOGL、RDDT、TTD、PINS、APP | +4%、−14%、−59%、−61%、−21%、−33% | 分歧 | [应用 5](narratives/ai-apps/05-ads-and-open-web.md)（分化） |
@@ -120,6 +120,7 @@
 | 出口管制 | NVDA、AMD；设备商 | [环境 2](narratives/ai-environment/02-export-controls.md) |
 | 数据中心的政治反弹 | CEG、VST、VRT、ETN、新云 | [环境 3](narratives/ai-environment/03-politics-after-midterms.md) |
 | 泡沫、轮动和股票供给 | 市值加权指数里的人工智能大盘股；ANT、CBRS、SPCX | [环境 4](narratives/ai-environment/04-positioning-and-supply.md) |
+| 人工智能安全：前沿风险和"放慢" | 放慢一侧：NVDA、AMD、MU、AVGO、INTC；风险一侧：CRWD、PANW、ZS、FTNT、NET；实验室：ANT、OpenAI | [环境 5](narratives/ai-environment/05-ai-safety.md) |
 
 **只登记的概念**
 
@@ -131,7 +132,7 @@
 | 稀土反制 | 尾部风险。中国拿稀土管制当筹码，对应美国的芯片立法 | MP（没有研究）、NVDA | 对 2025 年 10 月那批管制的暂停延了两个月，到 2027 年 1 月 10 日（[报道](https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/)） | 1 月 10 日到期后不再延 |
 | 芯片关税和回流 | 关税的威胁加上抵免，把产能和代工客户推向美国。英特尔是多的一面；进口服务器的公司是潜在的空的一面 | INTC、TSM、AMAT、LRCX、KLAC、DELL、SMCI | 自 2026 年 1 月 15 日起对少数先进芯片征 25% 的关税；范围更大的第二阶段全年没有日期（白宫公告，二手）。英特尔一侧见算力 13 | 第二阶段关税有了日期 |
 | 主权人工智能 | 多，但公布的规模远大于交付。有便宜的钱和电的政府，成为云厂商之外的买家 | NVDA、AMD、ORCL、CSCO、QCOM | 12 月 8 日，阿联酋园区的头 200 兆瓦建成、进入调试，G42 说这部分容量的"商业模式已经演变"为面向多个客户（[报道](https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/)） | 有公司按季披露主权客户的收入 |
-| 联邦和州的人工智能立法 | 偏空，对象是模型公司和建设。民主党控制国会后的议程是电费分摊、发布前测试和损害责任，都需要总统签字 | GOOGL、META、MSFT、ANT | 2025 年 12 月 11 日的第 14365 号行政令没有覆盖数据中心的基础设施；到 2026 年年中没有一部州法被推翻（律所简报） | 新一届国会有法案进入表决。数据中心一侧已经在环境 3 |
+| 联邦和州的人工智能立法 | 偏空，对象是模型公司和建设。民主党控制国会后的议程是电费分摊、发布前测试和损害责任，都需要总统签字。针对前沿模型的州法（加州 SB 53、纽约 RAISE 法）见[环境 5](narratives/ai-environment/05-ai-safety.md) | GOOGL、META、MSFT、ANT | 2025 年 12 月 11 日的第 14365 号行政令没有覆盖数据中心的基础设施；到 2026 年年中没有一部州法被推翻（律所简报） | 新一届国会有法案进入表决。数据中心一侧已经在环境 3 |
 | 版权和责任的诉讼 | 悬而未决。训练算不算合理使用还没有裁决 | MSFT、GOOGL、META、ANT；OpenAI | 第三巡回法院 2026 年 9 月 29 日维持汤森路透胜诉，只涉及非生成式的工具（[报道](https://www.niemanlab.org/2026/09/federal-appeals-court-upholds-thomson-reuters-landmark-ai-copyright-win/)）；《纽约时报》诉 OpenAI 没有开庭日期 | 有针对生成式模型的上诉判决 |
 | 欧盟法案延期 | 对在欧洲经营的模型公司略偏多。欧洲在放松，方向和美国相反 | 同上 | 高风险系统的义务从 2026 年 8 月 2 日推到 2027 年 12 月 2 日（[欧洲议会](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)） | 不单独建条目 |
 | 就业和劳动力 | 待定。增长快而就业不增，是生产率的繁荣还是投资的繁荣，没有定论。它是政治一侧潜在的燃料 | 见应用 4 | 11 月非农就业减少 6,000 人；1 到 10 月归因于人工智能的裁员约 12.1 万人，不到全部裁员的 1%（追踪网站，待核实） | 失业率上升并被归因于人工智能 |
